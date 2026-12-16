@@ -11,8 +11,8 @@
 using std::string;
 using std::cin, std::cout, std::endl;
 
-#include "config.h"
-#include "basic.h"
+#include "basic/config.h"
+#include "basic/basic.h"
 
 #define PtLst    std::vector<cv::Point>
 #define MajorLst std::vector<PtLst> 

@@ -1,0 +1,8 @@
+/* image.h */
+
+#pragma once
+
+#ifndef PROJECT_ROBO_10261108_CONFIG_H
+#define PROJECT_ROBO_10261108_CONFIG_H
+
+#endif // PROJECT_ROBO_10261108_CONFIG_H
