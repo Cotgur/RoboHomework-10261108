@@ -2,7 +2,12 @@
 
 #pragma once
 
-#ifndef PROJECT_ROBO_10261108_CONFIG_H
-#define PROJECT_ROBO_10261108_CONFIG_H
+#ifndef PROJECT_ROBO_10261108_IMAGE_H
+#define PROJECT_ROBO_10261108_IMAGE_H
 
-#endif // PROJECT_ROBO_10261108_CONFIG_H
+#include <opencv2/opencv.hpp>
+#include <iostream>
+#include <cstdio>
+#include <algorithm>
+
+#endif // PROJECT_ROBO_10261108_IMAGE_H

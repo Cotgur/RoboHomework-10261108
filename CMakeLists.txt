@@ -9,10 +9,13 @@ set(CMAKE_CXX_EXTENSIONS OFF)
 set(OpenCV_DIR "${CMAKE_CURRENT_LIST_DIR}/opencv/build/x64/vc15/lib")
 find_package(OpenCV REQUIRED)
 
-add_executable(PROJECT_ROBO_10261108    main.cpp
-                                        basic.cpp)
+add_executable(PROJECT_ROBO_10261108    src/main.cpp
+                                        src/basic/basic.cpp
+                                        src/image/image.cpp)
+
 
 target_include_directories(PROJECT_ROBO_10261108 PRIVATE ${OpenCV_INCLUDE_DIR})
+target_include_directories(PROJECT_ROBO_10261108 PRIVATE ${CMAKE_SOURCE_DIR}/src)
 target_link_libraries(PROJECT_ROBO_10261108 PRIVATE ${OpenCV_LIBS})
 target_compile_options(PROJECT_ROBO_10261108 PRIVATE /utf-8)
 
